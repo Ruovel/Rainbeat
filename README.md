@@ -25,7 +25,7 @@ Future updates will contain a song selection menu, song synchronization with cha
 ## Running Rainbeat
 
 **Requirements:** Java JDK
-
+ 
 **Installation Using Git:**
 1. Clone the repository: `git clone https://github.com/Korra-os/Rainbeat.git`
 2. Navigate to the project directory: `cd Rainbeat`
