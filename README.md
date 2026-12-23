@@ -104,4 +104,4 @@ Future updates will contain a song selection menu, song synchronization with cha
 
 ## Author
 
-Troy Cole, [GitHub](https://github.com/Korra-os).
+Troy Cole, [GitHub](https://github.com/Ruovel).
