@@ -33,7 +33,7 @@ Future updates will contain a song selection menu, song synchronization with cha
 4. Run the game: `java Main`
 
 **Installation Without Git:**
-1. Open the [Rainbeat GitHub Repository](https://github.com/Korra-os/Rainbeat/tree/main)
+1. Open the [Rainbeat GitHub Repository](https://github.com/Ruovel/Rainbeat/tree/main)
 2. Click on the green **Code** button
 3. Select **Download ZIP**
 4. Extract the downloaded ZIP file
